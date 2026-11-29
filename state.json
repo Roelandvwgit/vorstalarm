@@ -4,10 +4,10 @@
   "active": true,
   "clear_count": 0,
   "alerted_first": "2026-12-04",
-  "alerted_min": 0.3,
+  "alerted_min": -1.4,
   "imminent_sent": false,
-  "last_check": "2026-11-28T19:44",
-  "last_lowest": 0.3,
-  "last_lowest_time": "2026-12-04T07:00",
+  "last_check": "2026-11-29T08:11",
+  "last_lowest": -1.4,
+  "last_lowest_time": "2026-12-06T02:00",
   "last_heartbeat": "2026-11-23"
 }
