@@ -6,8 +6,8 @@
   "alerted_first": "2027-01-03",
   "alerted_min": 0.9,
   "imminent_sent": false,
-  "last_check": "2026-12-28T17:19",
-  "last_lowest": 1.0,
-  "last_lowest_time": "2027-01-04T06:00",
+  "last_check": "2026-12-29T02:39",
+  "last_lowest": 1.4,
+  "last_lowest_time": "2027-01-01T18:00",
   "last_heartbeat": "2026-12-28"
 }
