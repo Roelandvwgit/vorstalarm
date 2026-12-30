@@ -2,12 +2,12 @@
   "failure_notified": false,
   "location": "51.6702,4.0854",
   "active": true,
-  "clear_count": 1,
-  "alerted_first": "2027-01-01",
-  "alerted_min": 0.6,
+  "clear_count": 0,
+  "alerted_first": "2027-01-04",
+  "alerted_min": 0.3,
   "imminent_sent": false,
-  "last_check": "2026-12-30T15:04",
-  "last_lowest": 1.2,
-  "last_lowest_time": "2027-01-05T04:00",
+  "last_check": "2026-12-31T00:33",
+  "last_lowest": 0.3,
+  "last_lowest_time": "2027-01-04T07:00",
   "last_heartbeat": "2026-12-28"
 }
